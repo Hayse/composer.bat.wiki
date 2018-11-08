@@ -26,3 +26,11 @@ composer config -g repo.packagist composer https://packagist.phpcomposer.com
     }
 }
 ```
+
+## 取消镜像
+
+```
+composer config -g --unset repos.packagist
+```
+
+composer.lock 文件也要删掉才行,,composer.json文件内容也需作相关修改，去掉相关配置
