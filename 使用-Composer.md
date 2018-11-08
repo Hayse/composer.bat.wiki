@@ -13,3 +13,15 @@ composer install
 ```
 require 'vendor/autoload.php';
 ```
+
+### Composer自我更新
+
+将 Composer 自身升级到最新版本，只需要运行 self-update 命令。它将替换你的 composer.phar 文件到最新版本。
+
+```
+php composer.phar self-update
+```
+
+### 命令行
+
+为了从命令行获得帮助信息，请运行 composer 或者 composer list 命令，然后结合 --help 命令来获得更多的帮助信息。
